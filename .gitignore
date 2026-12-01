@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+.ipynb_checkpoints/
+
+
+DEV/M1.zip
+
+merged/
+
+partials/
+merged/
+partials/
+DEVR/
+developer-1/
+developer/
+run.log
+doc_map.json
+__pycache__/
+
+Corpus/DEV/
+Corpus/ANALYST/

@@ -1,0 +1,16 @@
+TEST QUERIES
+wics
+krone martins
+acm
+Informatics
+Hack
+oai
+ics clubs
+Jennifer Wong-Ma
+ICS52
+Minecraft
+
+INDEXING BUG
+- First version: 'wics' query returned 0 results
+- After optimization: we discovered that our indexer didn't index the entire DEV folder because some files corrupted during the transfer process to VSCode.
+- Fix: Reindexed DEV file on other laptops and successfully queried top 5 'wics' results
